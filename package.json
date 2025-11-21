@@ -1,0 +1,19 @@
+{
+  "name": "task-management-auth",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node database/setup.js",
+    "seed": "node database/setup.js --seed"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "sequelize": "^6.32.1",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1",
+    "body-parser": "^1.20.2"
+  }
+}
